@@ -1,8 +1,8 @@
 # Jekyll configuration for CBP Home App Analysis
 title: CBP Home App - Critical Privacy & Surveillance Analysis
 description: Public awareness and educational analysis of the CBP Home mobile application data collection practices
-baseurl: "/cbp-warning-site"
-url: "https://example.com"  # Update this with your actual domain
+baseurl: "/cbp-home"
+url: "https://antifasec.github.io"
 
 # Jekyll settings
 markdown: kramdown
